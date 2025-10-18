@@ -1,0 +1,81 @@
+* {
+    margin: 0
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f1f1f1;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    font-size: large;
+}
+
+.card {
+    color: rgba(76, 76, 76, 0.931);
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card .img-card {
+    height: 150px;
+    width: auto;
+    background-image: url("https://www.profesionalreview.com/wp-content/uploads/2020/04/MSI-Bravo-17-apuesta-de-lleno-por-la-arquitectura-AMD_2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.card input {
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+    padding: 3px 10px
+}
+
+
+
+.card button {
+    background-color: #04a23e;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+}
+
+.total-section {
+    width: 200px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.total-section .color {
+    display: flex;
+}
+
+.total-section .color div {
+    margin-left: 10px;
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+    border: solid 1px;
+}
